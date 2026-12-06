@@ -1,1 +1,1 @@
-# furmonic-site.
+# furmonic-site
